@@ -1,0 +1,1 @@
+![](file:///C:/Users/User/Desktop/MEDIA%20TECNICA/INTERPRETACION%20DE%20REQUISITOS/Captura.PNG)
