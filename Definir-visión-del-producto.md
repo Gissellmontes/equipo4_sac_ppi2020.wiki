@@ -1,1 +1,3 @@
 # VISIÓN
+
+## Es un proyecto para los estudiantes de los grados sextos y séptimos de básica secundaria, que tienen el problema de una educación poco eficiente en el área más de la materia de tecnología. Por eso hemos planteado un productor llamado a través del tiempo y es una aplicación donde beneficiara a las instituciones ya que este introducirá al niño a los conocimientos básicos de los medios de comunicación, internet y medios de transporte. A diferencia de otras aplicaciones tenemos las tres categorías más importantes y relevantes en la actualidad, además de que estarían todas en una sola aplicación, permitiendo al usuario a aprender de una forma más divertida y que cada vez que vaya avanzando pueda ir memorizando
