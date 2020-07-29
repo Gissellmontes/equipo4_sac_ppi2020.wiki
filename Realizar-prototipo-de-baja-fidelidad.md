@@ -1,11 +1,3 @@
 # PROTOTIPO DE BAJA FIDELIDAD 
-![1](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0001.jpg)
-![2](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0002.jpg)
-![3](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0003.jpg)
-![4](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0004.jpg)
-![5](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0005.jpg)
-![6](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0006.jpg)
-![7](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0007.jpg)
-![8](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0008.jpg)
-![9](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0009.jpg)
-![10](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/0010.jpg)
+![1](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/1.PNG)
+![1](https://github.com/Gissellmontes/equipo4_sac_ppi2020/blob/master/CUADRANTE%201/1.PNG)
